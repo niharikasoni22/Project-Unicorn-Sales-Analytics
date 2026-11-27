@@ -61,3 +61,7 @@ Query a relational sales database (customers, orders, order details, products), 
 
 - **PostgreSQL** — Querying and joining the database tables
 - **Google Sheets / Excel** — Calculated columns, pivot tables, conditional formatting and dropdowns
+
+---
+
+> **Note:** The Excel analysis was a team project. Questions 11–15 were solved with Alberto and questions 16–19 with Paul.
